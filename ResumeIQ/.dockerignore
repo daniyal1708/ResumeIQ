@@ -1,0 +1,13 @@
+.git
+.gitignore
+**/node_modules
+**/.env
+**/.env.*
+!**/.env.example
+server/data
+server/uploads
+client/dist
+coverage
+*.log
+docs
+PROGRESS_LOG.md
